@@ -66,6 +66,7 @@ class LaunchInitActions(QObject):
 
 	def run (self,*args):
 
+		self.manager.addSourcesListLliurex()
 		ret = self.manager.initActionsScript()
 
 		self.finished.emit(ret)
