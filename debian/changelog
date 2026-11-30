@@ -1,3 +1,9 @@
+lliurex-up (25.05.44) nobñe; urgency=medium
+
+  * Restored function than copy correct sources list
+  
+ -- Juan Ramon Pelegrina <juapesai@hotmail.com>  Mon, 30 Nov 2026 14:46:53 +0100
+
 lliurex-up (25.05.43) noble; urgency=medium
 
   * Refactorized code to improve performance 
